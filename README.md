@@ -129,7 +129,3 @@ notification-service/src/main/java/com/example/fooddelivery/notification/pattern
 ```
 
 Every class and interface is stored in a separate Java file.
-
-## Important note
-
-The Open-Meteo adapter currently uses fixed New York coordinates as a simple MVP implementation. A future version could add a geocoding adapter to convert arbitrary addresses into latitude and longitude.
